@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>آکادمی مارکتینگ و تولید محتوا</title>
+    <!-- فونت وزیرمتن برای ظاهر مدرن فارسی -->
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
+    <!-- آیکون‌های FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- هدر و منو -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">مارکت<span>پرو</span></a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#home">خانه</a></li>
+                    <li><a href="#courses">دوره‌های آموزشی</a></li>
+                    <li><a href="#tools">ابزارهای تولید محتوا</a></li>
+                    <li><a href="#contact">ارتباط با ما</a></li>
+                </ul>
+            </nav>
+            <button class="cart-btn" id="cartBtn">
+                <i class="fas fa-shopping-cart"></i>
+                <span id="cartCount">0</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- بخش معرفی (Hero) -->
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <h1>فروش و بازاریابی را <span class="highlight">حرفه‌ای</span> یاد بگیرید</h1>
+            <p>مجموعه کامل دوره‌های آموزشی دیجیتال مارکتینگ و بهترین ابزارهای کاربردی برای تولید محتوای جذاب و افزایش فروش.</p>
+            <div class="hero-btns">
+                <a href="#courses" class="btn btn-primary">مشاهده دوره‌ها</a>
+                <a href="#tools" class="btn btn-outline">ابزارهای تولید محتوا</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- بخش دوره‌های آموزشی -->
+    <section id="courses" class="section">
+        <div class="container">
+            <h2 class="section-title">دوره‌های آموزشی بازاریابی</h2>
+            <p class="section-subtitle">دوره‌های کاربردی برای ورود به بازار کار و رشد کسب‌وکار</p>
+            
+            <div class="grid" id="coursesGrid">
+                <!-- کارت‌ها با جاوااسکریپت پر می‌شوند -->
+            </div>
+        </div>
+    </section>
+
+    <!-- بخش ابزارهای تولید محتوا -->
+    <section id="tools" class="section bg-alt">
+        <div class="container">
+            <h2 class="section-title">فروشگاه ابزارهای تولید محتوا</h2>
+            <p class="section-subtitle">تجهیزات و پکیج‌های آماده برای تولید محتوای سریع و باکیفیت</p>
+            
+            <div class="grid" id="toolsGrid">
+                <!-- کارت‌ها با جاوااسکریپت پر می‌شوند -->
+            </div>
+        </div>
+    </section>
+
+    <!-- بخش ارتباط با ما و شبکه‌های اجتماعی -->
+    <footer id="contact" class="footer">
+        <div class="container footer-content">
+            <div class="footer-info">
+                <a href="#" class="logo">مارکت<span>پرو</span></a>
+                <p>همراه شما در مسیر رشد فروش و تولید محتوای خلاقانه در فضای دیجیتال.</p>
+            </div>
+            <div class="social-links-box">
+                <h3>ما را در شبکه‌های اجتماعی دنبال کنید</h3>
+                <div class="social-icons">
+                    <a href="https://instagram.com" target="_blank" title="اینستاگرام"><i class="fab fa-instagram"></i></a>
+                    <a href="https://t.me" target="_blank" title="تلگرام"><i class="fab fa-telegram-plane"></i></a>
+                    <a href="https://youtube.com" target="_blank" title="یوتیوب"><i class="fab fa-youtube"></i></a>
+                    <a href="https://linkedin.com" target="_blank" title="لینکدین"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://wa.me" target="_blank" title="واتساپ"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 تمامی حقوق برای مارکت‌پرو محفوظ است.</p>
+        </div>
+    </footer>
+
+    <!-- پنجره (Modal) ثبت و نمایش نظرات هر دوره -->
+    <div id="reviewModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" id="closeReviewModal">&times;</span>
+            <h3 id="reviewCourseTitle">نظرات دوره</h3>
+            
+            <div class="reviews-list" id="reviewsList">
+                <!-- لیست نظرات این بخش -->
+            </div>
+
+            <form id="reviewForm" class="review-form">
+                <h4>ثبت نظر جدید</h4>
+                <input type="text" id="reviewerName" placeholder="نام شما" required>
+                <select id="reviewerRating" required>
+                    <option value="5">⭐⭐⭐⭐⭐ عالی (5)</option>
+                    <option value="4">⭐⭐⭐⭐ خوب (4)</option>
+                    <option value="3">⭐⭐⭐ متوسط (3)</option>
+                    <option value="2">⭐⭐ ضعیف (2)</option>
+                    <option value="1">⭐ خیلی ضعیف (1)</option>
+                </select>
+                <textarea id="reviewerComment" rows="3" placeholder="نظر خود را درباره این دوره بنویسید..." required></textarea>
+                <button type="submit" class="btn btn-primary btn-block">ارسال نظر</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- پنجره سبد خرید -->
+    <div id="cartModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" id="closeCartModal">&times;</span>
+            <h3>سبد خرید شما</h3>
+            <div id="cartItems" class="cart-items"></div>
+            <div class="cart-total">
+                <span>جمع کل:</span>
+                <span id="cartTotalPrice">0 تومان</span>
+            </div>
+            <button class="btn btn-primary btn-block" onclick="checkout()">تکمیل خرید و پرداخت</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
